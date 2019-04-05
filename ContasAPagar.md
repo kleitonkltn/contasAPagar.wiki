@@ -1,6 +1,6 @@
 # a) descrição da equipe e seus papéis; 
-* KLEITON DE SOUZA ROCHA: DESENVOLVEDOR
-* RICHARD RIBEIRO SILVA: DESENVOLVEDOR 
+* KLEITON DE SOUZA ROCHA: XP Coach(Treinador)  /  XP Gold Owner(Dono)
+* RICHARD RIBEIRO SILVA: XP Coach(Treinador)  /  XP Gold Owner(Dono)
 
 # b) práticas XP utilizadas; 
 * PROGRAMAÇÃO E PARES;
