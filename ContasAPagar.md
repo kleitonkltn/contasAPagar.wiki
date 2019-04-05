@@ -1,31 +1,31 @@
 # a) descrição da equipe e seus papéis; 
 * KLEITON DE SOUZA ROCHA: DESENVOLVEDOR
-*RICHARD RIBEIRO SILVA: DESENVOLVEDOR 
+* RICHARD RIBEIRO SILVA: DESENVOLVEDOR 
 
 # b) práticas XP utilizadas; 
-*PROGRAMAÇÃO E PARES;
-*JOGO DO PLANEJAMENTO;
-*POSSE COLETIVA;
-*PADRÃO DE CODIFICAÇÃO;
-*CLIENTE PRESENTE;
-*REFATORAÇÃO;
+* PROGRAMAÇÃO E PARES;
+* JOGO DO PLANEJAMENTO;
+* POSSE COLETIVA;
+* PADRÃO DE CODIFICAÇÃO;
+* CLIENTE PRESENTE;
+* REFATORAÇÃO;
 
 # c) definições da infraestrutura de projeto utilizada; 
 ## Pessoas:
-*Kleiton de Souza Rocha;
-*Richard Ribeiro da Silva;
+* Kleiton de Souza Rocha;
+* Richard Ribeiro da Silva;
 
 ##Softwares
-*NetBeans;
-*Notepad++;
-*MySql Workbench;
+* NetBeans;
+* Notepad++;
+* MySql Workbench;
 
 ##REPOSITÓRIO PARA CONTROLE DE VERSIONAMENTO;
-*GitHub
+* GitHub
 
 # d) definições das configurações do projeto; 
-*Padrão MVC;
-*GitHub;
+* Padrão MVC;
+* GitHub;
 
 # e) o que foi estimado e o que foi realizado na primeira iteração; 
 Estimado tempo de 6 pontos cada iteração tempo superior ao que foi necessário, sera realizado uma melhor programação de pontos para cada iteração  assim sendo possível definir uma menor quantidade de ponto para cada iteração;
